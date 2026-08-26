@@ -1,0 +1,6 @@
+{
+  "name": "Diploma in English - A2 Level + Otabek",
+  "description": "Comprehensive Diploma in English - A2 Level with Otabek course. Alison-accredited curriculum covering 6 core modules, interactive grammar & vocabulary lessons, listening audio dialogues, speaking practice, quizzes, final diploma exam, and verifiable certificate generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
